@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arsitektur Lanjutan Komputer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body {
+      background: linear-gradient(to right, #e0f7fa, #e1f5fe);
+      color: #333;
+      line-height: 1.6;
+      padding: 20px;
+    }
+    header {
+      background-color: #0288d1;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.8em;
+      text-shadow: 1px 1px 2px #004d66;
+    }
+    header p {
+      font-size: 1.2em;
+      font-style: italic;
+    }
+    main {
+      max-width: 900px;
+      margin: auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    section h2 {
+      color: #0288d1;
+      margin-bottom: 12px;
+      font-size: 1.8em;
+      border-left: 5px solid #0288d1;
+      padding-left: 10px;
+    }
+    section p {
+      font-size: 1.05em;
+      text-align: justify;
+    }
+    ul {
+      margin-left: 20px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      color: #666;
+      font-size: 0.95em;
+    }
+    .highlight {
+      background-color: #e1f5fe;
+      padding: 5px 8px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Arsitektur Lanjutan Komputer</h1>
+    <p>Mengenal CPU, Memori, I/O, dan BUS dalam Sistem Komputer Modern</p>
+  </header>
+  <main>
+    <section>
+      <h2>1. Central Processing Unit (CPU)</h2>
+      <p><span class="highlight">CPU</span> adalah otak dari komputer yang bertanggung jawab menjalankan instruksi program. CPU terdiri dari tiga komponen utama: ALU (Arithmetic Logic Unit), CU (Control Unit), dan register. ALU menangani operasi matematika dan logika, CU mengatur aliran data dan instruksi, sementara register menyimpan data sementara yang sedang diproses. CPU modern menggunakan arsitektur pipelining dan paralelisme untuk meningkatkan performa.</p>
+    </section>
+    <section>
+      <h2>2. Memori</h2>
+      <p>Memori komputer terbagi menjadi dua kategori utama: memori utama (RAM) dan penyimpanan sekunder (SSD/HDD). RAM bersifat volatil dan digunakan untuk menyimpan data serta instruksi yang sedang diproses. Selain RAM, terdapat cache (L1, L2, L3) yang bekerja lebih cepat dan berdekatan dengan CPU. Hierarki memori ini membantu mempercepat akses data oleh prosesor.</p>
+    </section>
+    <section>
+      <h2>3. Input/Output (I/O)</h2>
+      <p>Sistem <span class="highlight">Input/Output</span> mencakup perangkat keras yang memungkinkan komputer berkomunikasi dengan lingkungan luar seperti keyboard, mouse, printer, dan monitor. I/O dapat dibagi menjadi sinkron dan asinkron serta dikendalikan oleh interrupt atau polling. I/O controller dan buffer digunakan untuk mengatur transfer data antara perangkat dan CPU agar lebih efisien.</p>
+    </section>
+    <section>
+      <h2>4. BUS</h2>
+      <p><span class="highlight">BUS</span> adalah jalur komunikasi yang digunakan untuk mentransfer data antara CPU, memori, dan perangkat I/O. Terdapat tiga jenis utama bus: data bus, address bus, dan control bus. Arsitektur modern sering menggunakan bus seperti PCIe untuk komunikasi kecepatan tinggi antara komponen. Topologi dan bandwidth bus memengaruhi performa keseluruhan sistem.</p>
+    </section>
+    <section>
+      <h2>Kesimpulan</h2>
+      <p>Memahami CPU, memori, I/O, dan BUS sangat penting dalam memahami kinerja komputer. Arsitektur lanjutan memungkinkan pengembangan sistem yang efisien, cepat, dan andal. Dengan fondasi ini, kita dapat mengoptimalkan perangkat keras dan perangkat lunak dalam berbagai aplikasi teknologi informasi.</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Oleh Mahasiswa Teknik Informatika</p>
+  </footer>
+</body>
+</html>
